@@ -160,7 +160,7 @@ function renderFooter() {
         <ul>
           <li>Wote Town, Makueni</li>
           <li>+254 712 345 678</li>
-          <li>info@makueniplumbers.co.ke</li>
+          <li>plumbersmakueni@gmail.com</li>
           <li>Mon–Sat, 7am–7pm</li>
         </ul>
       </div>
